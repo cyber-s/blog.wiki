@@ -8,4 +8,3 @@ CV, Exit Rate, Site speed(Speed Curve), A/B test(Google Optimize), UX(Hotjar) et
 - ### Improvement proposal
 UI/UX, Marketing event etc...
 
-
